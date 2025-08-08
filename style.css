@@ -1,0 +1,18 @@
+* {
+    box-sizing: border-box;
+}
+
+.plant-bed {
+    width: 200px;
+    height: 200px;
+    background: #e8f5e9;
+    border: 2px dashed #81c784;
+    padding: 20px;
+}
+
+.plant {
+  width: 30px;
+  height: 30px;
+  background-color: #ffd54f;
+  border-radius: 50%;
+}
